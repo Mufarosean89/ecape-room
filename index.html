@@ -20,8 +20,10 @@
       color: var(--text);
       min-height: 100vh;
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
+      gap: 24px;
       padding: 24px;
     }
     .card {
@@ -64,7 +66,7 @@
 </head>
 <body>
   <div class="card">
-    <h1>Escape Room - Video</h1>
+    <h1>Escape Room</h1>
     <p class="muted">Stream in your browser or download the full file.</p>
     <video controls preload="metadata" playsinline>
 <source src="https://archive.org/download/mufaro-escape-room-video/escape%20room.mp4" type="video/mp4" />
@@ -75,6 +77,19 @@
       <a class="btn secondary" href="https://archive.org/download/mufaro-escape-room-video/escape%20room.mp4" target="_blank" rel="noopener">Open in New Tab</a>
     </div>
     <div class="meta">File: escape room.mp4 &middot; Format: MP4</div>
+  </div>
+  <div class="card">
+    <h1>Escape Room 2</h1>
+    <p class="muted">Stream in your browser or download the full file.</p>
+    <video controls preload="metadata" playsinline>
+      <source src="https://archive.org/download/mufaro-escape-room-video-2/escape%20room2.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+    <div class="actions">
+      <a class="btn primary" href="https://archive.org/download/mufaro-escape-room-video-2/escape%20room2.mp4" download="escape room2.mp4">Download Video</a>
+      <a class="btn secondary" href="https://archive.org/download/mufaro-escape-room-video-2/escape%20room2.mp4" target="_blank" rel="noopener">Open in New Tab</a>
+    </div>
+    <div class="meta">File: escape room2.mp4 &middot; Format: MP4</div>
   </div>
 </body>
 </html>
